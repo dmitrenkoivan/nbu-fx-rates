@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nbu-fx-rates"
+version = "0.1.0"
+description = "Zero-dependency Python importer for official NBU (bank.gov.ua) exchange rates"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+nbu-fx-rates = "nbu_fx_rates.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
