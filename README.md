@@ -47,6 +47,32 @@ PYTHONPATH=src python3 -m nbu_fx_rates --all --csv-out nbu_rates.csv
 
 ---
 
+## Common NBU Currency Codes / Основні коди валют НБУ (ISO 4217)
+
+| Code (`cc`) | Numeric (`r030`) | Currency (EN) | Валюта (UA) |
+|---|---|---|---|
+| `USD` | `840` | US Dollar | Долар США |
+| `EUR` | `978` | Euro | Євро |
+| `PLN` | `985` | Polish Zloty | Злотий |
+| `GBP` | `826` | British Pound Sterling | Фунт стерлінгів |
+| `CHF` | `756` | Swiss Franc | Швейцарський франк |
+| `CAD` | `124` | Canadian Dollar | Канадський долар |
+| `CZK` | `203` | Czech Koruna | Чеська крона |
+| `HUF` | `348` | Hungarian Forint | Форинт |
+| `RON` | `946` | Romanian Leu | Румунський лей |
+| `MDL` | `498` | Moldovan Leu | Молдовський лей |
+| `SEK` | `752` | Swedish Krona | Шведська крона |
+| `NOK` | `578` | Norwegian Krone | Норвезька крона |
+| `DKK` | `208` | Danish Krone | Данська крона |
+| `JPY` | `392` | Japanese Yen | Єна |
+| `CNY` | `156` | Chinese Yuan | Юань Женьміньбі |
+| `TRY` | `949` | Turkish Lira | Турецька ліра |
+| `AUD` | `036` | Australian Dollar | Австралійський долар |
+| `XAU` | `959` | Gold (1 troy oz) | Золото |
+| `XDR` | `960` | Special Drawing Rights (IMF) | СПЗ (МВФ) |
+
+---
+
 ### Run Tests / Запуск тестів
 
 ```bash
@@ -61,6 +87,7 @@ python3 -m unittest discover -s tests -v
 
 ## Related Projects
 
+- [nbu-fx-rates-web](https://github.com/dmitrenkoivan/nbu-fx-rates-web) — Light HTML + JavaScript live viewer & Node.js script for NBU official exchange rates
 - [ua-bank-lookup](https://github.com/dmitrenkoivan/ua-bank-lookup) — Live Ukrainian bank lookup via NBU (`bank.gov.ua`) by IBAN, MFO, EDRPOU, or name
 - [iban-bank-lookup](https://github.com/dmitrenkoivan/iban-bank-lookup) — Multi-country live IBAN bank lookup (OpenIBAN + NBU)
 - [iban-validator](https://github.com/dmitrenkoivan/iban-validator) — Offline Python library & CLI for ISO 13616 IBAN validation (91 countries)
