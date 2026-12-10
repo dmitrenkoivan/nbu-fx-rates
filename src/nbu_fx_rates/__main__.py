@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Ivan Dmytrenko (https://github.com/dmitrenkoivan/nbu-fx-rates)
+# SPDX-License-Identifier: Apache-2.0
 """Entry point for `python -m nbu_fx_rates`."""
 
 import sys

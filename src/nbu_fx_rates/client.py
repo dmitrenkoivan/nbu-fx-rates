@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Ivan Dmytrenko (https://github.com/dmitrenkoivan/nbu-fx-rates)
+# SPDX-License-Identifier: Apache-2.0
 """Live NBU official exchange rate client (bank.gov.ua).
 
 EN: Queries the NBU StatService JSON API for latest or historical UAH rates.

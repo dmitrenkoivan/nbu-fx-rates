@@ -105,7 +105,7 @@ python3 -m unittest discover -s tests -v
 
 ## License & Legal Notice / Ліцензія та правова інформація
 
-- **Code License:** [MIT License](./LICENSE).
+- **Code License:** [Apache-2.0 License](./LICENSE) (see [NOTICE](./NOTICE) for required attribution to Ivan Dmytrenko and this repository).
 - **Data Source:** Official exchange rates are retrieved live from the [National Bank of Ukraine Open Data API](https://bank.gov.ua/en/about/open-data) (`bank.gov.ua`).
 - **Disclaimer:** Provided for engineering, analytics, and reporting automation; verify critical accounting/regulatory figures against official NBU publications.
 

@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Ivan Dmytrenko (https://github.com/dmitrenkoivan/nbu-fx-rates)
+# SPDX-License-Identifier: Apache-2.0
 """CLI for importing official NBU exchange rates."""
 
 from __future__ import annotations
