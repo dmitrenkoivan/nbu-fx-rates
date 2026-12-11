@@ -23,6 +23,18 @@ PYTHONPATH=src python3 -m nbu_fx_rates --all --csv-out nbu_rates.csv
 PYTHONPATH=src python3 -m nbu_fx_rates --date 20261208 --currency EUR --json
 ```
 
+### Use as a Python library
+
+```python
+from nbu_fx_rates import export_rates_csv, fetch_nbu_rates
+
+rates = fetch_nbu_rates(valcode="EUR")
+print(rates[0]["cc"], rates[0]["rate"], rates[0]["exchangedate"])
+
+all_rates = fetch_nbu_rates()
+export_rates_csv(all_rates, "nbu_rates.csv")
+```
+
 ---
 
 ## Українською
